@@ -1,0 +1,912 @@
+{
+    "common_phrases": {
+        "welcome_back": "soo dhawoow dib u soo noqo",
+        "loading": "Soo-rarid",
+        "hello_there_sign_in_to_continue": "Salaan, soo gal si aad u sii wadato",
+        "enter_your_6_digit_pin": "Geli Biinkaaga 6ta god ah si aad u sii wadato",
+        "enter_registered_phone_number": "Geli lambarka taleefanka ee diiwaangashan",
+        "sign_in": "soo gal",
+        "step": "Tallaabo",
+        "learn_more": "Baro wax dheeraad ah",
+        "complete": "Dhameystiran",
+        "continue": "Sii wad",
+        "required_fields": "Meelaha loo baahan yahay",
+        "error": "Khalad",
+        "success": "Guul",
+        "note": "Xusuusin",
+        "profit": "Faa'iido",
+        "search": "Raadi",
+        "today": "Maanta",
+        "active": "Firfircoon",
+        "inactive": "Aan firfircoonayn",
+        "all": "Dhammaan",
+        "cancel": "Jooji",
+        "save": "Keydi",
+        "delete": "Tirtir",
+        "edit": "Beddel",
+        "retry": "dib u tijaabi",
+        "go_back": "Dib u laabo",
+        "dial_now": "Garaac hadda",
+        "unable_open_dialer": "Ma suurtagelin in la furo taleefanka. Fadlan adigu gacanta ka garaac.",
+        "confirm": "Xaqiiji"
+    },
+    "signup": {
+        "title": "Diiwaangeli",
+        "create_account": "Abuur Xisaab",
+        "enter_phone": "Geli lambarka taleefankaaga si aad u bilowdo",
+        "phone_placeholder": "712345678",
+        "have_account": "Ma haysaa xisaab hore?",
+        "login": "Soo gal",
+        "link_account": "Ku xidh Xisaab",
+        "verify_phone": "Xaqiiji Taleefanka",
+        "otp_sent": "Geli lambarka OTP ee 6 god ah oo loo soo diray",
+        "no_otp": "Ma helin OTP?",
+        "resend_otp": "Dib u dir OTP",
+        "set_pin": "Deji PIN",
+        "secure_pin": "Abuur PIN 6 god ah oo ammaan ah",
+        "enter_pin": "Geli PIN",
+        "confirm_pin": "Xaqiiji PIN",
+        "biometrics": "Suugaanta Jirka",
+        "secure_with_biometrics": "Ammiin xisaabkaaga adiga oo isticmaalaya suugaanta jirka",
+        "enable_biometrics": "Daar {type}",
+        "biometrics_description": "Isticmaal {type}kaaga si aad u soo gasho si dhakhso badan oo ammaan badan",
+        "biometrics_not_available": "Suugaanta Jirka Ma Banaan",
+        "device_not_supported": "Qalabkaagu ma taageero xaqiijinta jirka ama lama dejin",
+        "setting_up": "Waa la dejinayaa...",
+        "skip_for_now": "Iska dhaaf hadda",
+        "personal_info": "Macluumaadka Shakhsiga",
+        "tell_about": "Nagu sheeg wax yar oo ku saabsan naftaada",
+        "first_name": "Magaca Koowaad",
+        "middle_name": "Magaca Dhexe",
+        "last_name": "Magaca Qoyska",
+        "name_placeholder": "Geli magacaaga",
+        "id_type": "Nooca Aqoonsiga",
+        "id_number": "Lambarka Aqoonsiga",
+        "passport_number": "Lambarka Baasaboorka",
+        "id_placeholder": "Geli lambarka Aqoonsiga/Baasaboorka",
+        "email": "Cinwaanka Email-ka",
+        "email_communication": "Waxaan ogeysiisyada ugu soo diri doonaa email-kaaga",
+        "email_placeholder": "Geli email-kaaga",
+        "activation_code": "Koodhka Firfircoonida",
+        "enter_activation_code": "Geli koodhka firfircoonida ee laguugu soo diray taleefankaaga",
+        "dob": "Taariikhda Dhalashada",
+        "dob_placeholder": "Sannadka-Bisha-Maanta",
+        "gender": "Jinsiga",
+        "gender_male": "Lab",
+        "gender_female": "Dheddig",
+        "gender_other": "Kale",
+        "gender_prefer_not": "Doorran maayo inaan sheego",
+        "pet_name": "Waa maxay magaca xayawaankaaga rabaayada ah?",
+        "favourite_car": "Waa maxay gaariga aad ugu jeceshahay?",
+        "friend_name": "Waa maxay magaca saaxiibkaa ugu fiican?",
+        "success": "Guul!",
+        "account_created": "Xisaabkaaga si guul leh ayaa loo abuuray",
+        "start_using": "Hadda waad bilaabi kartaa isticmaalida abka",
+        "security_questions": "Su'aalaha Ammaanka",
+        "security_questions_desc": "Sameyso su'aalaha ammaanka si aad u soo ceshato xisaabtaada",
+        "buttons": {
+            "send_otp": "Dir OTP",
+            "verify_otp": "Xaqiiji OTP",
+            "set_pin": "Deji PIN",
+            "continue": "Sii wad",
+            "complete_signup": "Dhamaystir Diiwaangelinta",
+            "get_started": "Bilow",
+            "processing": "Waa la hawli karaa..."
+        },
+        "errors": {
+            "phone_required": "Fadlan geli lambarka taleefanka ee sax ah",
+            "otp_required": "Fadlan geli OTP-ka 6 god ah",
+            "pin_required": "Fadlan dejiso PIN 6 god ah",
+            "pins_match": "PIN-ku ma isu eka",
+            "name_required": "Fadlan geli magacaaga",
+            "email_required": "Email-ka waa loo baahan yahay",
+            "valid_email": "Fadlan geli email sax ah",
+            "id_required": "Lambarka Baasaboorka/Aqoonsiga waa loo baahan yahay",
+            "dob_required": "Fadlan geli taariikhda dhalashadaada",
+            "dob_valid": "Taariikh aan ansax ahayn",
+            "dob_valid_age": "Waa inaad ugu yaraan tahay 18 sano jir",
+            "gender_required": "Fadlan dooro jinsigaaga"
+        },
+        "alerts": {
+            "biometrics_not_supported": "Lama Taageero",
+            "biometrics_not_supported_message": "Qalabkaagu ma taageero xaqiijinta jirka.",
+            "biometrics_not_setup": "{type} Lama Dejin",
+            "biometrics_not_setup_message": "Fadlan marka hore u deji {type} ee dejinta qalabkaaga.",
+            "open_settings": "Fur Dejinta",
+            "cancel": "Jooji",
+            "success": "Guul",
+            "biometrics_enabled": "{type} si guul leh ayaa loo dejiyay!",
+            "auth_failed": "Xaqiijintu Waxay Guuldareysatay",
+            "biometrics_failed": "Kuma suuroobi karin in {type} la daraa. Fadlan isku day mar kale.",
+            "error": "Khalad",
+            "something_wrong": "Wax khalad ah ayaa dhacay. Fadlan isku day mar kale.",
+            "skip_biometrics": "Ka dhaaf Suugaanta Jirka",
+            "skip_confirmation": "Waxaad ku dari kartaa suugaanta jirka wakhtiga dambe ee dejinta. Ma hubtaa inaad rabto inaad ka dhaafto?",
+            "skip": "Iska dhaaf"
+        }
+    },
+    "cbs": {
+        "title": "Ku Xidh Xisaab",
+        "link_existing_account": "Ku Xidh Xisaab Hore",
+        "enter_phone_begin": "Geli lambarka taleefankaaga si aad u bilowdo",
+        "phone_placeholder": "712345678",
+        "new_to_app": "Cusub abkan?",
+        "sign_up": "Diiwaangeli",
+        "verify_phone": "Xaqiiji Taleefanka",
+        "otp_sent_to": "Geli lambarka OTP ee 6 god ah oo loo soo diray",
+        "resend_otp_in": "Dib u dir OTP {{time}} ilbiriqsi gudahood",
+        "resend_otp": "Dib u dir OTP",
+        "verify_account": "Xaqiiji Xisaabta",
+        "enter_account_id": "Geli lambarka Xisaabta ama lambarka Aqoonsiga",
+        "account_id_placeholder": "tusaale: ACC00123456 ama CUS7890123",
+        "account_id_label": "Lambarka Xisaabta/Aqoonsiga",
+        "demo_accounts": "Isticmaal: ACC00123456, CUS7890123, ACC00234567, ama CUS8901234 demo u",
+        "retrieve_details": "Tani waxa loo isticmaali doonaa in la soo celiyo faahfaahinta macaamiishaada hore",
+        "confirm_details": "Xaqiiji Faahfaahintaada",
+        "verify_upload": "Xaqiiji macluumaadkaaga oo soo rar ganacsiga dhowaan la sameeyay",
+        "prefilled_cbs": "✓ Faahfaahin CBS ka hore loo buuxiyay. Cusbooneysii haddii loo baahdo.",
+        "upload_transactions": "Soo Rar Ganacsiga Dhowaan (Ikhtiyaari)",
+        "upload_description": "Soo rar PDF-ka ama sawirrada ee liiska bangiga ee dhowaan",
+        "tap_to_upload": "Taabo si aad u soo rarto faylka",
+        "file_types": "PDF, PNG, JPG ilaa 10MB",
+        "remove": "Ka saar",
+        "set_pin_mobile": "Deji PIN bangiga mobilka",
+        "account_linked": "Xisaabta waa la xidhay!",
+        "cbs_linked_success": "Xisaabkaaga CBS si guul leh ayaa loo xidhay",
+        "access_features": "Hadda waxaad ka heli kartaa dhammaan sifooyinka bangiga mobilka",
+        "account_details": "Faahfaahinta Xisaabta:",
+        "account": "Xisaab",
+        "balance": "Haraaga",
+        "status": "Xaaladda",
+        "buttons": {
+            "send_otp": "Dir OTP",
+            "verify_otp": "Xaqiiji OTP",
+            "fetch_details": "Soo qaad Faahfaahin",
+            "continue": "Sii wad",
+            "set_pin": "Deji PIN",
+            "go_to_dashboard": "Tag Dashboard-ka",
+            "complete_linking": "Dhamaystir Xidhitaanka",
+            "processing": "Waa la hawli karaa...",
+            "fetching_details": "Waa la soo qaadanayaa faahfaahin..."
+        },
+        "errors": {
+            "phone_required": "Fadlan geli lambarka taleefanka ee sax ah oo 9 god ah",
+            "otp_required": "Fadlan geli OTP 6 god ah",
+            "account_id_required": "Fadlan geli lambarka Xisaabta ama lambarka Aqoonsiga",
+            "name_required": "Fadlan geli magacaaga",
+            "pin_required": "Fadlan dejiso PIN 6 god ah",
+            "pins_match": "PIN-ku ma isu eka"
+        },
+        "alerts": {
+            "otp_sent": "OTP waa la diray",
+            "otp_resent": "OTP waa la dib u diray",
+            "error": "Khalad",
+            "invalid_otp": "OTP aan sax ahayn",
+            "enter_correct_otp": "Fadlan geli OTP-ka saxda ah",
+            "failed_send_otp": "Kuma dirayn OTP-ka. Fadlan isku day mar kale.",
+            "failed_verify_otp": "Kuma xaqiijin karin OTP-ka. Fadlan isku day mar kale.",
+            "failed_resend_otp": "Kuma dib u dirin OTP-ka. Fadlan isku day mar kale.",
+            "additional_verification": "Xaqiijin Dheeraad ah ayaa loo Baahan yahay",
+            "kyc_needs_verification": "KYC-gaagu wuxuu u baahan yahay xaqiijin.",
+            "account_status": "Xaaladda Xisaabta",
+            "account_inactive": "Xisaabtaagu waa {{status}}. Fadlan la xiriir taageerada.",
+            "customer_not_found": "Macaamiisha lama Helin",
+            "no_customer_details": "Macaamiisha lama helin faahfaahinta la soo bandhigay.",
+            "failed_fetch_details": "Kuma soo qaadan karin faahfaahinta macaamiisha. Fadlan isku day mar kale.",
+            "file_selected": "Guul",
+            "file_selected_message": "Faylka si guul leh ayaa loo dooray",
+            "failed_select_file": "Kuma dooran karin faylka",
+            "linking_failed": "Xidhitaanku wuu Fashilmay",
+            "failed_link_account": "Kuma xidhin karin xisaabta. Fadlan isku day mar kale.",
+            "something_wrong": "Wax khalad ah ayaa dhacay. Fadlan isku day mar kale."
+        }
+    },
+    "signin": {
+        "title": "Soo gal",
+        "forgot_pin": "Beddel lambarka sirta ah",
+        "no_account": "Akoon ma lihid?",
+        "sign_up": "Diiwaangeli",
+        "buttons": {
+            "sign_in": "Soo gal"
+        }
+    },
+    "dashboard": {
+        "quick_actions": {
+            "Products": "Tareed",
+            "Services": "Adeeg",
+            "Loans": "Amaah",
+            "more": "Wax badan",
+            "less": "Ka yar",
+            "title": "Tallaabooyin Degdeg ah"
+        },
+        "more_quick_actions": {
+            "Savings": "Keydinta",
+            "Withdraw": "La bax",
+            "Transfer_Funds": "Lacagaha Xawilaadda"
+        },
+        "products_and_services": {
+            "title": "Badeeco ama Adeeg",
+            "error_failed": "Ku guuldareystay inuu soo qaato alaabada",
+            "no_products": "Wax alaab ah ma jiraan hadda.",
+            "products": {
+                "agricultural_loans": {
+                    "title": "Amaah Beeraha (Beermaal)",
+                    "range": "Qiimaha $300 - $5,000",
+                    "period": "Muddada Lacag-bixinta 3 ilaa 12 bilood"
+                },
+                "livestock": {
+                    "title": "Xoolaha (Xoolmaal)",
+                    "range": "Qiimaha $500 - $10,000",
+                    "period": "Muddada Lacag-bixinta 6 ilaa 18 bilood"
+                }
+            }
+        },
+        "loans": {
+            "title": "Amaah Firfircoon",
+            "error_failed": "Ku guuldareystay inuu amaahdo soo qaato",
+            "active_loan": "AMAAN FIRFIRCOON",
+            "outstanding_balance": "Baalansiga harsan",
+            "make_payment": "Bixi",
+            "on_track": "Hadal haynta",
+            "no_loans": {
+                "title": "Ma u baahan tahay Lacag Degdeg ah?",
+                "description": "Hel ilaa $10,000 daqiiqado gudahood",
+                "benefits": {
+                    "fast": "Ansixin degdeg ah",
+                    "low": "Qiimayaal hooseeya"
+                },
+                "button": "Codso"
+            },
+            "principal": "Raasamaal",
+            "next_payment": "Bixinta xigta"
+        },
+        "savings": {
+            "no_savings": "Ma jiro koonto keyd ah",
+            "create_savings": "Abuur koonto keyd ah",
+            "new_account": "Koonto cusub",
+            "no_savings_desc": "Kaga billow safarkaaga inaad furto koonto keyd ah maanta oo aad hesho macaash tartan leh."
+        }
+    },
+    "accounts": {
+        "open_new_account": "Fur koonto cusub",
+        "open_now": "Furan hadda",
+        "configure_account": "Hagaaji koontadaada",
+        "choose_account_settings": "Hoos ka dooro habaynta koontadaada ee aad doorbidayso.",
+        "account_type": "Nooca koontada",
+        "select_account_type": "Dooro nooca koontada",
+        "home_branch": "Laanta guriga",
+        "select_your_branch": "Dooro laantaada",
+        "note_content": "Furitaanka koonto keyd oo cusub waxay kuu oggolaanaysaa inaad hesho dulsaar oo aad si hufan u maamusho lacagtaada. Koontooyinka qaarkood waxay yeelan karaan muddo xannibaad ah.",
+        "open_savings_account": "Fur koonto keyd ah",
+        "account_types_title": "Noocyada koontada",
+        "search_account_types": "Raadi noocyada koontada...",
+        "select_branch_title": "Dooro laanta",
+        "search_branches": "Raadi laamaha...",
+        "profit_rate": "Heerka faa'iidada",
+        "profit_rate_with_value": "{{rate}}% Heerka faa'iidada",
+        "profit_and_lock": "{{rate}}% Faa'iido · {{lock}} {{unit}}",
+        "earn_up_to": "Hel ilaa {{rate}}% Dulsaar",
+        "lock_period_label": "Muddada xannibaadda: {{period}} {{unit}}",
+        "success_opened": "Koontadaada si guul leh ayaa loo furay.",
+        "error_failed_open": "Ku guuldareystay in la furo koontada. Fadlan mar kale isku day.",
+        "select_fields_error": "Fadlan dooro labadaba nooca koontada iyo laanta.",
+        "withdraw": "La bixid",
+        "deposit": "Dhigid",
+        "transfer": "Wareejin",
+        "account_info": "Macluumaadka Akoonka",
+        "status": "Xaalad",
+        "opened_on": "La furay",
+        "branch": "Laanta",
+        "transaction_history": "Taariikhda Macaamillada",
+        "no_transactions": "Ma jiraan macaamillo",
+        "account_details": {
+            "title": "Faahfaahinta koontada",
+            "available_balance": "Baalansiga la heli karo",
+            "transaction_history": "Taariikhda macaamilka",
+            "download_statements": "Soo deji bayaannada",
+            "add_accounts": "Ku dar koontooyin"
+        },
+        "amount": "Tiro",
+        "phone_number": "Lambarka taleefanka",
+        "notes": "Xusuusin",
+        "action_desc": "Fadlan geli faahfaahinta hoose si aad u dhammaystirto {{action}}kaaga.",
+        "transfer_desc": "Sheeg koontada loo dirayo iyo tirada lacagta ee la wareejinayo.",
+        "transaction_successful": "Macaamilka si guul leh ayaa loo farsameeyay.",
+        "invalid_amount": "Fadlan geli xaddi sax ah.",
+        "transaction_failed": "Macaamilka lama dhammaystiri karo. Fadlan mar kale isku day.",
+        "error_fetching_details": "Waa ku guuldareysatay in la helo faahfaahinta koontada.",
+        "destination_account": "Koontada loo dirayo",
+        "ussd_initiated": "Dhigidda USSD ayaa bilaabatay. Fadlan eeg taleefankaaga.",
+        "ussd_opening_dialer": "Dhigidda USSD ayaa bilaabatay. Qalabka garaacista ayaa furmaya...",
+        "enter_account_id": "Geli aqoonsiga koontada",
+        "add_note_optional": "Ku dar xusuusin (ikhtiyaari)",
+        "payment_method": "Habka lacag bixinta",
+        "cash": "Kaash",
+        "insufficient_funds": "Lacag kugu filan ma jirto",
+        "phone_format_hint": "254 Kenya, 252 Soomaaliya",
+        "transfer_to_own": "U dir akoonnadayda",
+        "transfer_to_others": "U wareeji qof kale",
+        "select_account": "Dooro Akoonka",
+        "transfer_method": "Habka Wareejinta"
+    },
+    "onboarding": {
+        "title": "Ku soo dhowow Maal",
+        "subtitle": "Habka casriga ah ee loo maareeyo maaliyaddaada",
+        "get_started": "Bilow",
+        "skip": "Ka gudub",
+        "next": "Xiga",
+        "slides": {
+            "slide1": "Saaxiibka nolosha ee bulshada",
+            "slide2": "Maalgelinta beeraha si loo quudiyo bulshadayada",
+            "slide3": "Maalgelinta ganacsiyada si loo dhiso hantida bulshada"
+        }
+    },
+    "country": {
+        "title": "Waddanka",
+        "select_country": "Dooro waddankaaga"
+    },
+    "security_questions": {
+        "title": "Su'aalaha Amniga",
+        "desc": "Sameyso su'aalaha amniga si aad u soo ceshato koontada",
+        "select_question": "Dooro su'aal amni",
+        "answer_placeholder": "Jawaabtaada",
+        "save_questions": "Keydi su'aalaha",
+        "error_select_questions": "Fadlan dooro dhammaan 3-da su'aalood",
+        "error_answers_required": "Fadlan bixi jawaabaha dhammaan 3-da su'aalood",
+        "success_saved": "Su'aalaha amniga si guul leh ayaa loo keydiyay"
+    },
+    "settings": {
+        "title": "Dejinta",
+        "change_pin": {
+            "title": "Beddel PIN-ka",
+            "current_pin": "PIN-ka Hadda",
+            "new_pin": "PIN-ka Cusub",
+            "confirm_new_pin": "Xaqiiji PIN-ka Cusub",
+            "request_otp": "Codso OTP",
+            "enter_otp": "Geli OTP"
+        },
+        "settings_routes": {
+            "profile": "Muuqaalka",
+            "pin": "Biin",
+            "touch_id": "Aqoonsiga taabashada",
+            "language": "Luqadaha",
+            "notifications": "Ogeysiisyada",
+            "app_info": "Macluumaadka Abka",
+            "customer_support": "Taageerada Macaamiisha",
+            "logout": "Ka bax"
+        },
+        "categories": {
+            "account": "Xisaabta",
+            "security": "Amniga & Asturnaanta",
+            "preferences": "Doorbidyada",
+            "support": "Taageerada"
+        }
+    },
+    "products_screen": {
+        "search_placeholder": "Halkan ka raadi...",
+        "last_search": "Raadintii u dambeysay",
+        "clear_all": "Tirtir dhammaan",
+        "no_recent_searches": "Ma jiraan raadin dhowaan ah",
+        "search_results_for": "Natiijada raadinta \"{{query}}\"",
+        "filters": "Miirayaasha",
+        "no_results_found": "Wax natiijo ah lama helin",
+        "no_image_provided": "Ma jiro sawir la bixiyay",
+        "book": "Dalbo",
+        "recent_products": "Badeecadihii dhowaan",
+        "my_products": "Dalabaadeyda",
+        "categories": {
+            "machines": "Mashiinnada",
+            "laptops": "Labbatoobyada",
+            "furniture": "Alaabta guriga",
+            "mobiles": "Mobilada",
+            "all": "Dhammaan",
+            "savings": "Keydka",
+            "investment": "Maalgelinta",
+            "support": "Taageerada",
+            "consultation": "La-talinta",
+            "education": "Waxbarashada",
+            "group": "Kooxda",
+            "calculator": "Xisaabiyaha",
+            "items": "Alaabooyin",
+            "view_all": "Eeg dhamaan"
+        },
+        "products_available": "alaabooyin ayaa diyaar ah",
+        "off": "KA DHIMAN",
+        "view_details": "Eeg faahfaahinta",
+        "out_of_stock": "Waa ka dhamaadeen",
+        "unavailable": "Lama heli karo",
+        "adjust_search": "Isku day inaad bedesho raadintaada si aad u hesho waxaad raadineyso"
+    },
+    "loan_apply": {
+        "title": "Codso Deynta",
+        "step_of": "Tallaabada {{current}} ee {{total}}",
+        "amount_label": "Cadadka Deynta",
+        "amount_desc": "Dooro ama geli cadad gaar ah",
+        "custom_amount": "Cadad Gaar ah",
+        "amount_placeholder": "Geli cadadka ({{min}} - {{max}})",
+        "duration_label": "Muddada Deynta",
+        "duration_desc": "Muddo intee le'eg ayaad u baahan tahay deynta?",
+        "repayment_label": "Jadwalka Dib-u-bixinta",
+        "repayment_desc": "Immisa jeer ayaad jeclaan lahayd inaad bixiso lacagta?",
+        "summary_title": "Soo koobidda Deynta",
+        "profit_rate": "Heerka Ribada",
+        "profit": "Faa'iido",
+        "per_annum": "sanadkiiba",
+        "estimated_monthly": "Lacag bixinta Bishiiba ee la qiyaasay",
+        "continue_to_requirements": "Ku sii wad Shuruudaha",
+        "step_2_desc": "Tallaabada 2: Gudbi Dukumentiyada & Faahfaahinta Bangiga",
+        "repayment_schedules": {
+            "daily": "Maalinle",
+            "weekly": "Toddobaadle",
+            "biweekly": "Toddobaadkiiba laba jeer",
+            "monthly": "Bishiiba mar",
+            "quarterly": "Saddexdii biloodba mar",
+            "seasonal": "Xilliyeed"
+        }
+    },
+    "loan_requirements": {
+        "title": "Gudbi Codsiga",
+        "summary_title": "Soo koobidda Codsiga",
+        "loan_type": "Nooca Deynta",
+        "amount": "Cadadka",
+        "duration": "Muddada",
+        "monthly_payment": "Lacag bixinta Bishiiba",
+        "repayment_schedule": "Jadwalka Dib-u-bixinta",
+        "required_docs": "Dukumentiyada loo baahan yahay",
+        "upload_docs": "Gudbi dhammaan dukumentiyada loo baahan yahay",
+        "required": "Loo baahan yahay",
+        "optional": "Waa ikhtiyaari",
+        "upload": "Gudbi",
+        "uploaded": "Waa la gudbiyay",
+        "bank_info": "Macluumaadka Bangiga",
+        "bank_desc": "Halkee ayaan kuugu soo dirnaa lacagta?",
+        "select_bank": "Dooro Bangiga",
+        "enter_bank": "Geli magaca bangiga",
+        "account_number": "Lambarka Koontada",
+        "enter_account": "Geli lambarkaaga koontada",
+        "account_name": "Magaca Koontada",
+        "as_appears": "Sidii ay ugu qorneyd koontada bangiga",
+        "bank_details_summary": "Faahfaahinta Bangiga:",
+        "account": "Koontada",
+        "name": "Magaca",
+        "terms_conditions": "Shuruudaha & Xaaladaha",
+        "read_agree": "Fadlan akhri oo ogolaaw si aad u sii wadato",
+        "agree_text": "Waxaan ogolahay Shuruudaha & Xaaladaha iyo Siyaasadda Asturnaanta",
+        "view_terms": "Eeg Shuruudaha",
+        "privacy_policy": "Siyaasadda Asturnaanta",
+        "important_notes": "Xusuusin Muhiim ah:",
+        "note_authorize": "Markaad gudbinayso codsigan, waxaad u ogolaanaysaa Maal MFI inay xaqiijiso macluumaadkaaga",
+        "note_approval": "Ogolaanshaha deynta waxay ku xiran tahay xaqiijinta iyo qiimeynta deynta",
+        "note_disbursement": "Lacagta waxaa lagu bixin doonaa 2-3 maalmood oo shaqo gudaheed ka dib marka la ogolaado",
+        "submit_application": "Gudbi Codsiga",
+        "confirm_accurate": "Waxaan xaqiijinayaa in dhammaan macluumaadku ay sax yihiin",
+        "success_title": "Codsiga waa la Gudbiyay!",
+        "success_desc": "Codsigaaga deynta si guul leh ayaa loo gudbiyay. Waxaa lagu ogeysiin doonaa heerka uu marayo 2-3 maalmood oo shaqo gudaheed.",
+        "view_status": "Eeg Heerka",
+        "return_to_loans": "Ku laabo Deymaha"
+    },
+    "loan_status": {
+        "title": "Heerka Deynta",
+        "view_status": "Eeg Xaaladda",
+        "make_payment": "Bixi Lacag",
+        "next_payment_due": "Lacag Bixinta Xigta",
+        "due_on": "Waa in la bixiyaa marka ay tahay {{date}}",
+        "outstanding_balance": "Baalansiga harsan",
+        "recent_transactions": "Dhaqdhaqaaqyadii u dambeeyay",
+        "loan_payment": "Bixinta Deynta",
+        "disbursement": "Bixinta Lacagta (Disbursement)",
+        "details_title": "Faahfaahinta Deynta",
+        "applied_date": "Taariikhda la codsaday",
+        "approved_date": "Taariikhda la ogolaaday",
+        "disbursement_bank": "Bangiga lacagta lagu helay",
+        "payment_modal_title": "Bixi Lacag",
+        "select_payment": "Dooro nooca lacag bixinta:",
+        "full_payment": "Bixinta oo dhan",
+        "pay_full": "Bixi baaqiga oo dhan: {{amount}}",
+        "partial_payment": "Bixinta qayb ka mid ah",
+        "next_installment": "Qaybta xigta",
+        "pay_next": "Bixi qaybta xigta: {{amount}}",
+        "enter_amount": "Geli cadadka aad bixinayso:",
+        "confirm_payment": "Xaqiiji Lacag Bixinta",
+        "payment_success": "Lacag bixinta waa lagu guuleystay!",
+        "payment_success_desc": "Lacag bixinta {{amount}} si guul leh ayaa loo farsameeyay.",
+        "statuses": {
+            "pending": "Wuu socdaa",
+            "approved": "Waa la ogolaaday",
+            "active": "Waa firfircoon yahay",
+            "completed": "Waa la dhameeyay",
+            "rejected": "Waa la diiday",
+            "defaulted": "Waa lagu fashilmay"
+        },
+        "status_descs": {
+            "pending": "Codsigaaga waa la eegayaa. Waxaan ku ogeysiin doonaa marka go'aan laga gaaro.",
+            "approved": "Hambalyo! Deyntaadii waa la ogolaaday. Lacagta dhowaan ayaa laguu soo diri doوناa.",
+            "active": "Deyntaada waa firfircoon tahay. Lacag bixinta xigta waa {{date}}.",
+            "rejected": "Nasiib darro, codsigaaga lama ogolaan. La xiriir taageerada macaamiisha si aad u hesho faahfaahinta."
+        },
+        "stats": {
+            "balance": "Baaqiga",
+            "available_balance": "Baaqiga bannaan",
+            "paid": "La bixiyay",
+            "paid_pct": "{{percent}}% ayaa la bixiyay"
+        }
+    },
+    "loans_screen": {
+        "title": "Alaabta Deynta",
+        "subtitle": "Ka dooro noocyada kala duwan ee maalgelinta ee dabacsan",
+        "view_details": "Fiiri Faahfaahinta",
+        "tabs": {
+            "all": "Dhammaan Deymaha",
+            "mine": "Deymahayga"
+        },
+        "profit": "Faa'iido",
+        "minimum": "Ugu yaraan",
+        "maximum": "Ugu badnaan",
+        "repayment": "Bixinta",
+        "flexible": "Dabacsan",
+        "no_products": "Ma jiraan alaab deyn ah oo la heli karo xilligan.",
+        "no_loan_products": "Ma Jiraan Alaab Deymo Ah",
+        "no_active_loans": "Ma Jiraan Deymo Firfircoon",
+        "total_payable": "Wadarta la bixinayo"
+    },
+    "loans": {
+        "beermaal": {
+            "title": "Deynta Beeraha (Beermaal)",
+            "short_desc": "Xalalka maaliyadeed ee ku habboon beeralayda si ay u ballaariyaan hawlahooda uuna u kordho wax soo saarka beeraha."
+        },
+        "xoolomaal": {
+            "title": "Xoolaha (Xoolomaal)",
+            "short_desc": "Taageero maaliyadeed oo loogu talagalay beeralayda xoolaha iyo ganacsatada si ay u iibsadaan xoolo uuna u hagaageen dhaqashada xoolaha."
+        },
+        "badmaal": {
+            "title": "Kalluumeysiga (Badmaal)",
+            "short_desc": "Deymo gaar ah oo loogu talagalay kalluumeysatada si ay u iibsadaan qalabka kalluumeysiga uuna u ballaariyaan hawlahooda kalluumeysiga."
+        },
+        "business": {
+            "title": "Deymaha Ganacsiyada Yaryar",
+            "short_desc": "Raasumaalka shaqada iyo deymaha ballaarinta ee ganacsiyada yaryar iyo kuwa dhexe."
+        },
+        "medical": {
+            "title": "Deymaha Caafimaadka ee Degdegga ah",
+            "short_desc": "Si dhakhso leh u helidda lacagaha loogu talagalay xaaladaha degdegga ah ee caafimaadka iyo kharashyada daryeelka caafimaadka."
+        }
+    },
+    "services_screen": {
+        "title": "Adeegyada Maal",
+        "subtitle": "Xalalka maaliyadeed ee waafaqsan Shareecada qof kasta",
+        "search_placeholder": "Raadi adeegyada...",
+        "no_services_found": "Wax adeegyo ah lama helin",
+        "try_different": "Isku day qayb kale ama erey kale oo raadin ah",
+        "featured": "Caan ah",
+        "calculate": "Xisaabi",
+        "learn_more": "Baro wax dheeraad ah",
+        "select_service": "Dooro adeegga",
+        "amount_label": "Lacagta ($)",
+        "duration_label": "Muddada (bilood)",
+        "duration_placeholder": "Geli muddada",
+        "calculate_button": "Xisaabi faa'iidada",
+        "service_not_found": "Adeegga lama helin",
+        "start_ussd": "Ku billow USSD",
+        "dial_to_begin": "Garaac {{code}} si aad u bilowdo",
+        "how_it_works": "Sida uu u shaqeeyo",
+        "key_features": "Tilmaamaha Muhiimka ah",
+        "requirements": "Shuruudaha",
+        "eligibility": "Yaa u qalma",
+        "shariah_compliant_title": "Wuxuu waafaqsan yahay Shareecada",
+        "shariah_compliant_desc": "Adeeggan wuxuu si buuxda u waafaqsan yahay mabaadi'da maaliyadda Islaamka. Ma jiro ribo. Dhammaan maalgelinta iyo soo-celinta waxay ku saleysan yihiin habab anshax leh oo ay ansixisay Shareecada.",
+        "contact_info": "Macluumaadka xiriirka",
+        "business_hours": "Saacadaha shaqada: 8:00 AM - 5:00 PM",
+        "reset_calculator": "Dib u xisaabi",
+        "profit_calculator": "Xisaabiyaha Faa'iidada",
+        "amount_placeholder": "Geli cadadka",
+        "buying_price": "Qiimaha iibka unugtiiba ($)",
+        "selling_price": "Qiimaha iibinta unugtiiba ($)",
+        "quantity": "Tiro",
+        "additional_expenses": "Kharashyo dheeraad ah ($)",
+        "overhead_costs": "Kharashyada guud ($)",
+        "total_cost": "Wadarta kharashka",
+        "total_revenue": "Wadarta dakhliga",
+        "net_profit": "Faa'iidada saafi ah",
+        "net_loss": "Khasaaraha saafi ah",
+        "profit_margin": "Xadiga faa'iidada",
+        "roi": "Soo-celinta Maalgelinta",
+        "break_even": "Waxaad u baahan tahay inaad iibiso {{count}} cutub si aad u hesho qarashkaaga",
+        "maximization_tips": "Talooyinka kordhinta faa'iidada",
+        "tip_reduce_overhead": "Yaree kharashyada guud halkii ay suurtagal tahay",
+        "tip_bulk_buy": "Ku iibso jumlad si aad u hesho qiimo ka jaban",
+        "tip_increase_price": "Si tartiib tartiib ah u kordhi qiimaha iibka",
+        "tip_minimize_waste": "Iska yaree daadinta iyo khasaaraha",
+        "tip_track_expenses": "Si sax ah ula soco dhammaan kharashyada",
+        "amount_range": "Xadiga lacagta",
+        "period": "Mudada",
+        "profit_rate": "Heerka faa'iidada",
+        "share_message": "Ka eeg {{title}} Maal Microfinance: {{desc}}. Booqo mareegtayada si aad u hesho faahfaahin dheeraad ah."
+    },
+    "services_data": {
+        "1": {
+            "title": "Adeegga Tooko",
+            "short_desc": "Nidaamka cusub ee Ayuuto/Hagbad oo loogu talagalay shakhsiyaadka si ay u kaydsadaan una labanlaabaan maalgelintooda",
+            "desc": "Adeegga Tooko wuxuu casriyeynayaa nidaamka dhaqanka Soomaalida ee Ayuuto/Hagbad si loo caawiyo shakhsiyaadka dakhligoodu hooseeyo si ay u dhistaan caadooyin kayd iyo maalgelin joogto ah. Isticmaalayaashu waxay kaydsadaan cadad go'an muddo hore loo soo doortay (toddobaadle, bille, sannadle), muddadaas ka dibna, Maal waxay labanlaabaysaa kaydkooda sidii soo-celin maalgashi ah.",
+            "how_it_works": [
+                "Dooro muddada kaydkaaga (1 toddobaad, 1 bil, 1 sano)",
+                "Deji cadadka tabarucaada joogtada ah",
+                "Samee kayd joogto ah muddadaas lagu jiro",
+                "Markay muddadu dhammaato, hel kaydkaaga oo labanlaabmid ah oo ay Maal bixisay",
+                "Ku sii wad wareegyo kayd oo cusub"
+            ],
+            "features": [
+                "Labanlaab kaydkaaga markay muddadu dhammaato",
+                "Mudooyin kayd oo dabacsan",
+                "Ma jiro baaqi ugu yar oo loo baahan yahay",
+                "Isku xirka lacagaha mobilada",
+                "Dhisidda anshaxa maaliyadda"
+            ],
+            "requirements": [
+                "Aqoonsi dawladeed (ID)",
+                "Diiwaangelinta akoonka Maal",
+                "Akoon lacagta mobilada"
+            ],
+            "eligibility": [
+                "Shakhsiyaadka jira 18 sano iyo ka badan",
+                "Ilo dakhli oo joogto ah",
+                "Ballanqaadka muddada kaydka"
+            ],
+            "savings_period": "1 toddobaad ilaa 1 sano",
+            "profit_rate_val": "100% soo-celin markay muddadu dhammaato"
+        },
+        "2": {
+            "title": "Barnaamijka Taran",
+            "short_desc": "Kaydka muddada go'an oo leh qaybsiga faa'iidada laga helo maalgelinta hay'adaha",
+            "desc": "Barnaamijka Taran wuxuu u oggolaanayaa macaamiisha inay dhigtaan lacag muddo go'an oo ay helaan qayb ka mid ah faa'iidooyinka laga helo maalgelinta lagu sameeyo mashaariicda waafaqsan Shareecada. Tani waa maalgelin ku saleysan Mudaraba halkaas oo faa'iidada lagu qaybsado maalgashalaha iyo maareeyaha sanduuqa.",
+            "how_it_works": [
+                "Dhig lacag muddo go'an oo u dhaxaysa 12-36 bilood",
+                "Lacagaha waxaa loo ururiyaa maalgelin waafaqsan Shareecada",
+                "Hel qayb faa'iido ah oo ku saleysan waxqabadka maalgelinta",
+                "Hel raasumaalkii + faa'iidada markay muddadu dhammaato",
+                "Ikhtiyaarka ah in dib loo maalgaliyo si otomaatig ah"
+            ],
+            "features": [
+                "Qaybsiga faa'iidada oo waafaqsan Shareecada",
+                "Muddo go'an oo leh soo-celin la saadaalin karo",
+                "Maareynta sanduuqa oo xirfad leh",
+                "Soo-celin ka sarreysa kaydka caadiga ah",
+                "Kala duwanaanshaha maalgelinta"
+            ],
+            "requirements": [
+                "Aqoonsi dawladeed (ID)",
+                "Caddeynta ciwaanka",
+                "Kaydka ugu yar oo ah $1000",
+                "Faahfaahinta akoonka bangiga"
+            ],
+            "eligibility": [
+                "Shakhsiyaadka iyo ganacsiyada",
+                "Da'da ugu yar: 21 sano",
+                "Aqoonsi sax ah",
+                "Caddeynta isha lacagta"
+            ],
+            "savings_period": "12-36 bilood",
+            "profit_rate_val": "12-18% sannadkiiba"
+        },
+        "3": {
+            "title": "Barnaamijka Taakulo",
+            "short_desc": "Taageerada maaliyadeed ee qaraabada qurbajoogta iyo ganacsiyada yaryar",
+            "desc": "Barnaamijka Taakulo wuxuu siiyaa taageero maaliyadeed shakhsiyaadka ku nool Soomaaliya—gaar ahaan kuwa leh qaraabo qurbajoog ah ama maamula ganacsiyo—si loogu caawiyo inay bilaabaan ama ballaariyaan dhaqdhaqaaqyada dakhli-soo-saarka ah. Tan waxaa ku jira deymaha ganacsiyada yaryar, maalgelinta qalabka, iyo raasumaalka shaqada.",
+            "how_it_works": [
+                "Codso taageerada maaliyadda yaryar",
+                "Sheeg baahiyaha ganacsi ama shakhsi",
+                "Hel qiimeynta deynta iyo ogolaanshaha",
+                "Hel bixinta lacagta",
+                "Dib u bixi adigoo isticmaalaya shuruudo dabacsan"
+            ],
+            "features": [
+                "Ikhtiyaarka taageerada qoyska qurbajoogta",
+                "Maalgelinta ballaarinta ganacsiga",
+                "Heerarka dulsaarka ee tartanka leh",
+                "Mudooyin nimco ah (grace periods) oo diyaar ah",
+                "La-talinta ganacsiga oo lagu daray"
+            ],
+            "requirements": [
+                "Qorshe ganacsi ama soo jeedin mashruuc",
+                "Dukumentiyada aqoonsiga",
+                "Caddeynta ganacsiga (haddii ay khuseyso)",
+                "Macluumaadka dammiinka"
+            ],
+            "eligibility": [
+                "Dadka degan Soomaaliya ee leh qaraabo qurbajoog ah",
+                "Milkiilayaasha ganacsiyada yaryar",
+                "Dhaqdhaqaaqa dakhli-soo-saarka ah",
+                "Taariikh deyn oo wanaagsan"
+            ],
+            "savings_period": "6-24 bilood muddada deynta",
+            "profit_rate_val": "15-18% sannadkiiba"
+        },
+        "4": {
+            "title": "Barnaamijka Tanaad",
+            "short_desc": "Lacag bixinta taageerada qoyska ee otomaatigga ah oo leh bixinta lacagaha ee loo qorsheeyay",
+            "desc": "Barnaamijka Tanaad wuxuu u oggolaanayaa dadka isticmaala inay dhigtaan lacag oo ay dejiyaan lacag bixin otomaatig ah xubnaha qoyska ama dadka kale. Isticmaalayaashu waxay cayimi karaan inta jeer ee lacagta bixinta (toddobaadle, bille, iwm.) Maal si otomaatig ah ayay ugu diri doontaa lacagta dadka ku qoran jadwalka.",
+            "how_it_works": [
+                "Ku shub lacag akoonka Tanaad",
+                "Ku dar dadka aad lacagta u dirayso adoo raacinaya faahfaahintooda",
+                "Deji inta jeer ee lacagta la bixinayo iyo cadadka",
+                "Maal si otomaatig ah ayay u diraysaa lacagaha",
+                "La soco macaamilada iyo baaqiga haray"
+            ],
+            "features": [
+                "Lacag bixinta taageerada qoyska oo otomaatig ah",
+                "Maareynta dhowr qof oo lacagta loo dirayo",
+                "Ikhtiyaaro jadwal oo dabacsan",
+                "Raadraaca macaamilka ee waqtiga dhabta ah",
+                "Isku xirka lacagaha mobilada"
+            ],
+            "requirements": [
+                "Aqoonsi dawladeed (ID)",
+                "Aqoonsiga dadka lacagta loo dirayo",
+                "Akoonada lacagta mobilada",
+                "Caddeynta xiriirka (ikhtiyaari)"
+            ],
+            "eligibility": [
+                "Shakhsiyaadka leh qoysas ay mas'uul ka yihiin",
+                "Ilo dakhli oo joogto ah",
+                "Aqoonsi sax ah",
+                "Akoon lacagta mobilada oo firfircoon"
+            ],
+            "savings_period": "Socda",
+            "profit_rate_val": "N/A - Ku saleysan khidmadda adeegga"
+        },
+        "5": {
+            "title": "Talo Maal",
+            "short_desc": "La-talin ganacsi oo bilaash ah iyo adeegyo talo-bixin",
+            "desc": "Talo Maal waxay siisaa adeegyo la-talin ganacsi oo bilaash ah ganacsatada iyo milkiilayaasha ganacsiyada yaryar. Hel talo khabiir ku saabsan qorshaynta ganacsiga, maareynta maaliyadda, istaraatiijiyadaha suuqa, iyo fursadaha koritaanka ee laga helayo la-taliyayaal ganacsi oo khibrad leh.",
+            "how_it_works": [
+                "Codso la-talin adigoo isticmaalaya app-ka, taleefanka, ama adoo imaanaya xafiiska",
+                "Dooro nooca la-talinta (ganacsi, maaliyadeed, iwm.)",
+                "Ballanso waqtiga la-taliyaha",
+                "Hel talooyin iyo talo-bixinno laguu gaaryeelay",
+                "Hel taageero daba-gal ah haddii loo baahdo"
+            ],
+            "features": [
+                "La-talin ganacsi oo bilaash ah",
+                "Talo maaliyadeed oo khabiir ah",
+                "Horumarinta qorshaha ganacsiga",
+                "Taageerada falanqaynta suuqa",
+                "Qorshaynta istaraatiijiyadda koritaanka"
+            ],
+            "requirements": [
+                "Diiwaangelinta ganacsiga (ganacsiyada)",
+                "Macluumaadka aasaasiga ah ee ganacsiga",
+                "Faahfaahinta mawduuca la-talinta"
+            ],
+            "eligibility": [
+                "Ganacsatada iyo milkiilayaasha ganacsiga",
+                "Aas-aasayaasha shirkadaha cusub",
+                "Dadka qorshaynaya ganacsiyo",
+                "Ganacsiyada hadda jira ee raadinaya koritaan"
+            ]
+        },
+        "6": {
+            "title": "Maal Dhowr",
+            "short_desc": "Tababarka aqoonta maaliyadda iyo aqoon-is-weydaarsiyo",
+            "desc": "Maal Dhowr waxay bixisaa barnaamijyo tababar oo dhanka aqoonta maaliyadda ah iyo aqoon-is-weydaarsiyo lagu barayo shakhsiyaadka iyo ganacsiyada maareynta lacagta, kaydka, maalgelinta, iyo qorshaynta maaliyadda. Barnaamijyada waxaa lagu heli karaa fool-ka-fool iyo onlayn.",
+            "how_it_works": [
+                "Eeg barnaamijyada tababarka ee diyaar ah",
+                "Isku diiwaangeli aqoon-is-weydaarsiyada ama koorsooyinka",
+                "Ka qaybgal fasallada fool-ka-foolka ah ama onlaynka ah",
+                "Baro xirfadaha maareynta maaliyadda",
+                "Hel shahaado markaad dhammayso"
+            ],
+            "features": [
+                "Tababarka aqoonta maaliyadda oo bilaash ah",
+                "Tababarayaal shahaado haysta",
+                "Xirfadaha maareynta lacagta ee dhabta ah",
+                "Waxbarashada maaliyadda ganacsiga",
+                "Barnaamijyada aqoonta maaliyadda dhalinyarada"
+            ],
+            "requirements": [
+                "Diiwaangelinta barnaamijyada qaarkood",
+                "Aqoonsiga aasaasiga ah",
+                "Ballanqaadka ka qaybgalka fasallada"
+            ],
+            "eligibility": [
+                "Dhammaan dadka daneynaya waxbarashada maaliyadda",
+                "Milkiilayaasha ganacsiga iyo shaqaalaha",
+                "Dhalinyarada iyo ardayda",
+                "Kooxaha bulshada"
+            ]
+        },
+        "7": {
+            "title": "Maal Coop Service",
+            "short_desc": "Kaydka kooxda iyo barnaamijka maalgelinta ee iskaashatooyinka",
+            "desc": "Adeegga Maal Coop waxaa loogu talagalay kooxaha, iskaashatooyinka, iyo ururada si ay u ururiyaan kheyraadka kaydka iyo maalgelinta guud. Waxay la mid tahay Tooko laakiin waxaa loogu talagalay kooxo qabanqaabsan oo leh hadafyo maaliyadeed oo ay wadaagaan.",
+            "how_it_works": [
+                "Kooxdu waxay isku diiwaangelisaa iskaashato ahaan",
+                "Deji hadafyada iyo xeerarka kaydka kooxda",
+                "Xubnuhu waxay sameeyaan tabarucaad joogto ah",
+                "Lacagaha waxaa loo ururiyaa maalgelin kooxeed",
+                "Faa'iidada waxaa loo qaybiyaa si waafaqsan tabarucaada"
+            ],
+            "features": [
+                "Maareynta kaydka kooxda",
+                "Fursadaha maalgelinta wadajirka ah",
+                "Raadraaca tabarucaada ee hufan",
+                "Go'aan ka gaarista maalgelinta ee kooxda",
+                "Soo-celin sare iyada oo loo marayo kheyraadka la isku daray"
+            ],
+            "requirements": [
+                "Dukumentiyada diiwaangelinta kooxda",
+                "Aqoonsiga xubnaha",
+                "Xeerka kooxda/xeerarka",
+                "Saxiixayaasha la idmay"
+            ],
+            "eligibility": [
+                "Iskaashatooyinka diiwaangashan",
+                "Kooxaha bulshada",
+                "Ururada ganacsiga",
+                "Ugu yaraan 5 xubnood"
+            ],
+            "savings_period": "3-24 bilood",
+            "profit_rate_val": "Ku saleysan maalgelinta kooxda"
+        },
+        "8": {
+            "title": "Adeegga Degaan Maal",
+            "short_desc": "Horumarinta bulshada iyo maalgelinta kaabayaasha dhaqaalaha",
+            "desc": "Adeegga Degaan Maal wuxuu siiyaa maalgelin mashaariicda horumarinta bulshada, hagaajinta kaabayaasha dhaqaalaha, iyo adeegyada dadweynaha. Tan waxaa ku jira mashaariicda biyaha, fayadhowrka, xarumaha bulshada, iyo hindisayaasha kale ee waxtarka u leh xubno badan oo bulshada ka mid ah.",
+            "how_it_works": [
+                "Bulshadu waxay aqoonsataa baahida horumarineed",
+                "Gudbi soo jeedinta mashruuca iyo miisaaniyadda",
+                "Bulshada oo dhaqaale ururisa iyo Maal oo ku dartay lacag",
+                "Hirgelinta mashruuca oo leh kormeer",
+                "Lahaanshaha iyo dayactirka bulshada"
+            ],
+            "features": [
+                "Maalgelinta horumarinta bulshada",
+                "Lacag u dhiganta (matching funds) oo ka timaada Maal",
+                "Taageerada maareynta mashruuca",
+                "Isticmaalka lacagta oo hufan",
+                "Mashaariic bulsho oo waara"
+            ],
+            "requirements": [
+                "Soo jeedinta mashruuca bulshada",
+                "Daraasadda suurtogalnimada",
+                "Ballanqaadka tabarucaada bulshada",
+                "Qorshaha hirgelinta mashruuca"
+            ],
+            "eligibility": [
+                "Kooxaha bulshada ee diiwaangashan",
+                "Iskaashiga dawladda hoose",
+                "Ururada aan macaash doonka ahayn",
+                "Guddiyada horumarinta bulshada"
+            ],
+            "savings_period": "Ku saleysan mashruuca",
+            "profit_rate_val": "Soo-celinta bulshada ee maalgelinta"
+        },
+        "9": {
+            "title": "Xisaab Maal",
+            "short_desc": "Xisaabiyaha faa'iidada iyo qalabka qorshaynta maaliyadda",
+            "desc": "Xisaab Maal waa xisaabiye dijitaal ah oo ka caawiya dadka isticmaala inay qiyaasaan faa'iidooyinka, soo-celinta, iyo saadaasha maaliyadda ee adeegyada kala duwan ee Maal. Qorshee kaydkaaga, maalgelintaada, iyo deymahaaga adigoo isticmaalaya xisaabin sax ah.",
+            "how_it_works": [
+                "Dooro nooca adeegga ee la xisaabinayo",
+                "Geli cadadka, muddada, iyo waxyaabaha kale",
+                "Eeg soo-celinta la xisaabiyay iyo saadaasha",
+                "Isbarbar dhig xaalado kala duwan",
+                "Keydi oo la wadaag xisaabinta"
+            ],
+            "features": [
+                "Xisaabinta faa'iidada iyo soo-celinta",
+                "Qalabka saadaasha kaydka",
+                "Xisaabiyeyaasha dib u bixinta deynta",
+                "Isbarbar dhigga xaaladaha maalgelinta",
+                "Dhoofinta (export) iyo la wadaagidda natiijooyinka"
+            ],
+            "requirements": [
+                "Macluumaadka maaliyadda ee aasaasiga ah",
+                "Qiyaasaha adeegga"
+            ],
+            "eligibility": [
+                "Dhammaan macaamiisha Maal iyo kuwa rajada ah",
+                "Qorsheeyayaasha maaliyadda",
+                "Milkiilayaasha ganacsiga",
+                "Shakhsiyaadka qorsheynaya maaliyadooda"
+            ]
+        }
+    }
+}

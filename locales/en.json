@@ -1,0 +1,921 @@
+{
+    "common_phrases": {
+        "welcome_back": "Welcome back",
+        "loading": "Loading...",
+        "hello_there_sign_in_to_continue": "Hello there, sign in to continue",
+        "enter_your_6_digit_pin": "Enter Your 6  digit Pin To Continue",
+        "enter_registered_phone_number": "Enter the registered phone number",
+        "sign_in": "Sign In",
+        "learn_more": "Learn More",
+        "complete": "Complete",
+        "continue": "Continue",
+        "required_fields": "Required Fields",
+        "error": "Error",
+        "success": "Success",
+        "note": "Note",
+        "profit": "Profit",
+        "search": "Search",
+        "today": "Today",
+        "active": "Active",
+        "inactive": "Inactive",
+        "all": "All",
+        "cancel": "Cancel",
+        "save": "Save",
+        "delete": "Delete",
+        "edit": "Edit",
+        "retry": "Retry",
+        "go_back": "Go Back",
+        "dial_now": "Dial Now",
+        "unable_open_dialer": "Unable to open dialer. Please dial manually.",
+        "confirm": "Confirm"
+    },
+    "signup": {
+        "title": "Sign Up",
+        "create_account": "Create Account",
+        "enter_phone": "Enter your phone number to get started",
+        "phone_placeholder": "712345678",
+        "have_account": "Have an existing account?",
+        "login": "Login",
+        "verify_phone": "Verify Phone",
+        "otp_sent": "Enter the 6-digit OTP sent to",
+        "no_otp": "Didn't receive OTP?",
+        "resend_otp": "Resend OTP",
+        "set_pin": "Set PIN",
+        "secure_pin": "Create a secure 6-digit PIN",
+        "enter_pin": "Enter PIN",
+        "confirm_pin": "Confirm PIN",
+        "biometrics": "Biometrics",
+        "secure_with_biometrics": "Secure your account with biometrics",
+        "enable_biometrics": "Enable {type}",
+        "biometrics_description": "Use your {type} for faster and more secure login",
+        "biometrics_not_available": "Biometrics Not Available",
+        "device_not_supported": "Your device doesn't support biometric authentication or it's not set up",
+        "setting_up": "Setting Up...",
+        "skip_for_now": "Skip for now",
+        "personal_info": "Personal Info",
+        "tell_about": "Tell us a little about yourself",
+        "first_name": "First Name",
+        "middle_name": "Middle Name",
+        "last_name": "Last Name",
+        "name_placeholder": "Enter your name",
+        "id_type": "ID Type",
+        "id_number": "ID Number",
+        "passport_number": "Passport Number",
+        "id_placeholder": "Enter your ID/Passport number",
+        "email": "Email Address",
+        "email_communication": "We will send notifications to your email",
+        "email_placeholder": "Enter your email",
+        "activation_code": "Activation Code",
+        "enter_activation_code": "Enter the activation code sent to your phone",
+        "dob": "Date of Birth",
+        "dob_placeholder": "YYYY-MM-DD",
+        "gender": "Gender",
+        "gender_male": "Male",
+        "gender_female": "Female",
+        "gender_other": "Other",
+        "gender_prefer_not": "Prefer not to say",
+        "pet_name": "What's your pet name?",
+        "favourite_car": "What's your favourite car?",
+        "friend_name": "What's the name of your best friend?",
+        "success": "Success!",
+        "account_created": "Your account has been created successfully",
+        "start_using": "You can now start using the app",
+        "security_questions": "Security Questions",
+        "security_questions_desc": "Set up security questions for account recovery",
+        "buttons": {
+            "send_otp": "Send OTP",
+            "verify_otp": "Verify OTP",
+            "set_pin": "Set PIN",
+            "continue": "Continue",
+            "complete_signup": "Complete Signup",
+            "get_started": "Get Started",
+            "processing": "Processing..."
+        },
+        "errors": {
+            "phone_required": "Please enter a valid phone number",
+            "otp_required": "Please enter the 6-digit OTP",
+            "pin_required": "Please set a 6-digit PIN",
+            "pins_match": "PINs do not match",
+            "name_required": "Please enter your name",
+            "email_required": "Email is required",
+            "valid_email": "Please enter a valid email address",
+            "id_required": "Passport/ID number is required",
+            "dob_required": "Please enter your birth date",
+            "dob_valid": "Invalid date",
+            "dob_valid_age": "You must be at least 18 years old",
+            "gender_required": "Please select your gender"
+        },
+        "alerts": {
+            "biometrics_not_supported": "Not Supported",
+            "biometrics_not_supported_message": "Your device does not support biometric authentication.",
+            "biometrics_not_setup": "{type} Not Set Up",
+            "biometrics_not_setup_message": "Please set up {type} in your device settings first.",
+            "open_settings": "Open Settings",
+            "cancel": "Cancel",
+            "success": "Success",
+            "biometrics_enabled": "{type} has been enabled successfully!",
+            "auth_failed": "Authentication Failed",
+            "biometrics_failed": "Could not enable {type}. Please try again.",
+            "error": "Error",
+            "something_wrong": "Something went wrong. Please try again.",
+            "skip_biometrics": "Skip Biometrics",
+            "skip_confirmation": "You can enable biometrics later in settings. Are you sure you want to skip?",
+            "skip": "Skip"
+        }
+    },
+    "cbs": {
+        "title": "Link Account",
+        "link_existing_account": "Link Existing Account",
+        "enter_phone_begin": "Enter your phone number to begin",
+        "phone_placeholder": "712345678",
+        "new_to_app": "New to the app?",
+        "sign_up": "Sign Up",
+        "verify_phone": "Verify Phone",
+        "otp_sent_to": "Enter the 6-digit OTP sent to",
+        "resend_otp_in": "Resend OTP in {{time}}s",
+        "resend_otp": "Resend OTP",
+        "verify_account": "Verify Account",
+        "enter_account_id": "Enter your Account Number or ID Number",
+        "account_id_placeholder": "e.g., ACC00123456 or CUS7890123",
+        "account_id_label": "Account/ID Number",
+        "demo_accounts": "Use: ACC00123456, CUS7890123, ACC00234567, or CUS8901234 for demo",
+        "retrieve_details": "This will be used to retrieve your existing customer details",
+        "confirm_details": "Confirm Your Details",
+        "verify_upload": "Verify your information and upload recent transactions",
+        "prefilled_cbs": "✓ Details pre-filled from CBS. Update if needed.",
+        "upload_transactions": "Upload Recent Transactions (Optional)",
+        "upload_description": "Upload PDF or images of recent bank statements",
+        "tap_to_upload": "Tap to upload file",
+        "file_types": "PDF, PNG, JPG up to 10MB",
+        "remove": "Remove",
+        "set_pin_mobile": "Set PIN for mobile banking",
+        "account_linked": "Account Linked!",
+        "cbs_linked_success": "Your CBS account has been successfully linked",
+        "access_features": "You can now access all mobile banking features",
+        "account_details": "Account Details:",
+        "account": "Account",
+        "balance": "Balance",
+        "status": "Status",
+        "buttons": {
+            "send_otp": "Send OTP",
+            "verify_otp": "Verify OTP",
+            "fetch_details": "Fetch Details",
+            "continue": "Continue",
+            "set_pin": "Set PIN",
+            "go_to_dashboard": "Go to Dashboard",
+            "complete_linking": "Complete Linking",
+            "processing": "Processing...",
+            "fetching_details": "Fetching Details..."
+        },
+        "errors": {
+            "phone_required": "Please enter a valid 9-digit phone number",
+            "otp_required": "Please enter a 6-digit OTP",
+            "account_id_required": "Please enter your Account or ID Number",
+            "name_required": "Please enter your name",
+            "pin_required": "Please set a 6-digit PIN",
+            "pins_match": "PINs do not match"
+        },
+        "alerts": {
+            "otp_sent": "OTP Sent",
+            "otp_resent": "OTP Resent",
+            "error": "Error",
+            "invalid_otp": "Invalid OTP",
+            "enter_correct_otp": "Please enter the correct OTP",
+            "failed_send_otp": "Failed to send OTP. Please try again.",
+            "failed_verify_otp": "Failed to verify OTP. Please try again.",
+            "failed_resend_otp": "Failed to resend OTP. Please try again.",
+            "additional_verification": "Additional Verification Required",
+            "kyc_needs_verification": "Your KYC needs verification.",
+            "account_status": "Account Status",
+            "account_inactive": "Your account is {{status}}. Please contact support.",
+            "customer_not_found": "Customer Not Found",
+            "no_customer_details": "No customer found with the provided details.",
+            "failed_fetch_details": "Failed to fetch customer details. Please try again.",
+            "file_selected": "Success",
+            "file_selected_message": "File selected successfully",
+            "failed_select_file": "Failed to select file",
+            "linking_failed": "Linking Failed",
+            "failed_link_account": "Failed to link account. Please try again.",
+            "something_wrong": "Something went wrong. Please try again."
+        }
+    },
+    "signin": {
+        "title": "Sign In",
+        "forgot_pin": "Change Pin",
+        "no_account": "Don't have an account?",
+        "sign_up": "Sign Up",
+        "buttons": {
+            "sign_in": "Sign In"
+        }
+    },
+    "dashboard": {
+        "quick_actions": {
+            "Products": "Tareed",
+            "Services": "Services",
+            "Loans": "Loans",
+            "more": "More",
+            "less": "Less",
+            "title": "Quick Actions"
+        },
+        "more_quick_actions": {
+            "Savings": "Savings",
+            "Withdraw": "Withdraw",
+            "Transfer_Funds": "Transfer Funds"
+        },
+        "products_and_services": {
+            "title": "Products and Services",
+            "error_failed": "Failed to fetch products",
+            "no_products": "No products available at the moment.",
+            "products": {
+                "agricultural_loans": {
+                    "title": "Agricultural Loans (Beermaal)",
+                    "range": "Range $300 - $5,000",
+                    "period": "Repayment Period 3 to 12 months"
+                },
+                "livestock": {
+                    "title": "Livestock (Xoolomaal)",
+                    "range": "Range $500 - $10,000",
+                    "period": "Repayment Period  6 to 18 months"
+                }
+            }
+        },
+        "loans": {
+            "title": "Active Loans",
+            "error_failed": "Failed to fetch loans",
+            "active_loan": "ACTIVE LOAN",
+            "outstanding_balance": "Outstanding Balance",
+            "make_payment": "Make Payment",
+            "on_track": "On Track",
+            "no_loans": {
+                "title": "Need Quick Cash?",
+                "description": "Get up to $10,000 in a few minutes",
+                "benefits": {
+                    "fast": "Fast approval",
+                    "low": "Low rates"
+                },
+                "button": "Apply"
+            },
+            "principal": "Principal",
+            "next_payment": "Next Payment"
+        },
+        "savings": {
+            "no_savings": "No Savings Account",
+            "create_savings": "Create Savings Account",
+            "new_account": "New Account",
+            "no_savings_desc": "Start your journey by opening a savings account today and earn competitive returns."
+        }
+    },
+    "accounts": {
+        "open_new_account": "Open New Account",
+        "open_now": "Open Now",
+        "configure_account": "Configure Your Account",
+        "choose_account_settings": "Choose your preferred account settings below.",
+        "account_type": "Account Type",
+        "select_account_type": "Select Account Type",
+        "home_branch": "Home Branch",
+        "select_your_branch": "Select Your Branch",
+        "note_content": "Opening a new savings account will allow you to earn profit and manage your funds more effectively. Some accounts may have a lock-in period.",
+        "open_savings_account": "Open Savings Account",
+        "account_types_title": "Account Types",
+        "search_account_types": "Search account types...",
+        "select_branch_title": "Select Branch",
+        "search_branches": "Search branches...",
+        "profit_rate": "Profit Rate",
+        "profit_rate_with_value": "{{rate}}% Profit Rate",
+        "profit_and_lock": "{{rate}}% Profit · {{lock}} {{unit}}",
+        "earn_up_to": "Earn up to {{rate}}% Profit",
+        "lock_period_label": "Lock period: {{period}} {{unit}}",
+        "success_opened": "Your account has been successfully opened.",
+        "error_failed_open": "Failed to open account. Please try again.",
+        "select_fields_error": "Please select both account type and branch.",
+        "plan_details": "Plan Details",
+        "plan_amount": "Plan Amount",
+        "plan_start_date": "Start Date",
+        "plan_end_date": "End Date",
+        "plan_frequency": "Frequency",
+        "plan_installment_count": "Total Installments",
+        "refresh": "Refresh",
+        "daily": "Daily",
+        "weekly": "Weekly",
+        "monthly": "Monthly",
+        "select_frequency": "Select Frequency",
+        "plan_amount_placeholder": "Enter amount to save regularly",
+        "withdraw": "Withdraw",
+        "deposit": "Deposit",
+        "transfer": "Transfer",
+        "account_info": "Account Info",
+        "status": "status",
+        "opened_on": "opened on",
+        "branch": "branch",
+        "transaction_history": "Transaction History",
+        "no_transactions": "No transactions",
+        "account_details": {
+            "title": "Account Details",
+            "available_balance": "Available balance",
+            "transaction_history": "Transaction History",
+            "download_statements": "Download Statements",
+            "add_accounts": "Add Accounts"
+        },
+        "amount": "Amount",
+        "phone_number": "Phone Number",
+        "notes": "Notes",
+        "action_desc": "Please enter the details below to complete your {{action}}.",
+        "transfer_desc": "Specify the destination account and amount to transfer funds.",
+        "transaction_successful": "The transaction was processed successfully.",
+        "invalid_amount": "Please enter a valid amount.",
+        "transaction_failed": "The transaction could not be completed. Please try again.",
+        "error_fetching_details": "Failed to fetch account details.",
+        "destination_account": "Destination Account",
+        "ussd_initiated": "USSD deposit initiated. Please check your phone.",
+        "ussd_opening_dialer": "USSD deposit initiated. Opening dialer...",
+        "enter_account_id": "Enter account ID",
+        "add_note_optional": "Add a note (optional)",
+        "payment_method": "Payment Method",
+        "cash": "Cash",
+        "insufficient_funds": "insufficient Funds",
+        "phone_format_hint": "Select Country Code +252 for Somalia or +254 for Kenya",
+        "transfer_to_own": "Send to my own accounts",
+        "transfer_to_others": "Transfer to someone else",
+        "select_account": "Select Account",
+        "transfer_method": "Transfer Method"
+    },
+    "onboarding": {
+        "title": "Welcome to Maal",
+        "subtitle": "The smart way to manage your finances",
+        "get_started": "Get Started",
+        "skip": "Skip",
+        "next": "Next",
+        "slides": {
+            "slide1": "Community Lifelong Partner",
+            "slide2": "Financing Farms To Feed Our Communities",
+            "slide3": "Financing Businesses To Build Community Wealth"
+        }
+    },
+    "country": {
+        "title": "Country",
+        "select_country": "Select your country"
+    },
+    "security_questions": {
+        "title": "Security Questions",
+        "desc": "Set up security questions for account recovery",
+        "select_question": "Select a security question",
+        "answer_placeholder": "Your answer",
+        "save_questions": "Save Questions",
+        "error_select_questions": "Please select all 3 questions",
+        "error_answers_required": "Please provide answers for all 3 questions",
+        "success_saved": "Security questions saved successfully"
+    },
+    "settings": {
+        "title": "Settings",
+        "change_pin": {
+            "title": "Change PIN",
+            "current_pin": "Current PIN",
+            "new_pin": "New PIN",
+            "confirm_new_pin": "Confirm New PIN",
+            "request_otp": "Request OTP",
+            "enter_otp": "Enter OTP"
+        },
+        "settings_routes": {
+            "profile": "Profile",
+            "pin": "Pin",
+            "touch_id": "Touch ID",
+            "language": "Languages",
+            "notifications": "Notifications",
+            "app_info": "App Information",
+            "customer_support": "Customer Support",
+            "logout": "Logout"
+        },
+        "categories": {
+            "account": "Account",
+            "security": "Security & Privacy",
+            "preferences": "Preferences",
+            "support": "Support"
+        }
+    },
+    "products_screen": {
+        "search_placeholder": "Search here...",
+        "last_search": "Last search",
+        "clear_all": "Clear all",
+        "no_recent_searches": "No recent searches",
+        "search_results_for": "Search result for \"{{query}}\"",
+        "filters": "Filters",
+        "no_results_found": "No results found",
+        "no_image_provided": "No image was provided",
+        "book": "Book",
+        "recent_products": "Recent Products",
+        "my_products": "My Orders",
+        "categories": {
+            "machines": "Machines",
+            "laptops": "Laptops",
+            "furniture": "Furniture",
+            "mobiles": "Mobiles",
+            "all": "All",
+            "savings": "Savings",
+            "investment": "Investment",
+            "support": "Support",
+            "consultation": "Consultation",
+            "education": "Education",
+            "group": "Group",
+            "calculator": "Calculator",
+            "items": "Items",
+            "view_all": "View All"
+        },
+        "products_available": "products available",
+        "off": "OFF",
+        "view_details": "View Details",
+        "out_of_stock": "Out of Stock",
+        "unavailable": "Unavailable",
+        "adjust_search": "Try adjusting your search to find what you're looking for"
+    },
+    "loan_apply": {
+        "title": "Apply for Loan",
+        "step_of": "Step {{current}} of {{total}}",
+        "amount_label": "Loan Amount",
+        "amount_desc": "Select or enter custom amount",
+        "custom_amount": "Custom Amount",
+        "amount_placeholder": "Enter amount ({{min}} - {{max}})",
+        "duration_label": "Loan Duration",
+        "duration_desc": "How long do you need the loan for?",
+        "repayment_label": "Repayment Schedule",
+        "repayment_desc": "How often would you like to make payments?",
+        "summary_title": "Loan Summary",
+        "profit_rate": "Profit Rate",
+        "per_annum": "per annum",
+        "estimated_monthly": "Estimated Monthly Payment",
+        "continue_to_requirements": "Continue to Requirements",
+        "step_2_desc": "Step 2: Submit Documents & Bank Details",
+        "repayment_schedules": {
+            "daily": "Daily",
+            "weekly": "Weekly",
+            "biweekly": "Bi-weekly",
+            "monthly": "Monthly",
+            "quarterly": "Quarterly",
+            "seasonal": "Seasonal"
+        }
+    },
+    "loan_requirements": {
+        "title": "Submit Application",
+        "summary_title": "Application Summary",
+        "loan_type": "Loan Type",
+        "amount": "Amount",
+        "duration": "Duration",
+        "monthly_payment": "Monthly Payment",
+        "repayment_schedule": "Repayment Schedule",
+        "required_docs": "Required Documents",
+        "upload_docs": "Upload all required documents",
+        "required": "Required",
+        "optional": "Optional",
+        "upload": "Upload",
+        "uploaded": "Uploaded",
+        "bank_info": "Bank Information",
+        "bank_desc": "Where should we send your funds?",
+        "select_bank": "Select Bank",
+        "enter_bank": "Enter bank name",
+        "account_number": "Account Number",
+        "enter_account": "Enter your account number",
+        "account_name": "Account Name",
+        "as_appears": "As it appears on bank account",
+        "bank_details_summary": "Bank Details:",
+        "account": "Account",
+        "name": "Name",
+        "terms_conditions": "Terms & Conditions",
+        "read_agree": "Please read and agree to continue",
+        "agree_text": "I agree to the Terms & Conditions and Privacy Policy",
+        "view_terms": "View Terms",
+        "privacy_policy": "Privacy Policy",
+        "important_notes": "Important Notes:",
+        "note_authorize": "By submitting this application, you authorize Maal MFI to verify your information",
+        "note_approval": "Loan approval is subject to verification and credit assessment",
+        "note_disbursement": "Funds will be disbursed within 2-3 business days after approval",
+        "submit_application": "Submit Application",
+        "confirm_accurate": "I confirm all information is accurate",
+        "success_title": "Application Submitted!",
+        "success_desc": "Your loan application has been submitted successfully. You will be notified of the status within 2-3 business days.",
+        "view_status": "View Status",
+        "return_to_loans": "Return to Loans"
+    },
+    "loan_status": {
+        "title": "Loan Status",
+        "view_status": "View Status",
+        "make_payment": "Make a Payment",
+        "next_payment_due": "Next Payment Due",
+        "due_on": "Due on {{date}}",
+        "outstanding_balance": "Outstanding Balance",
+        "recent_transactions": "Recent Transactions",
+        "loan_payment": "Loan Payment",
+        "disbursement": "Disbursement",
+        "details_title": "Loan Details",
+        "applied_date": "Applied Date",
+        "approved_date": "Approved Date",
+        "disbursement_bank": "Disbursement Bank",
+        "payment_modal_title": "Make Payment",
+        "select_payment": "Select payment option:",
+        "full_payment": "Full Payment",
+        "pay_full": "Pay full balance: {{amount}}",
+        "partial_payment": "Partial Payment",
+        "next_installment": "Next Installment",
+        "pay_next": "Pay next installment: {{amount}}",
+        "enter_amount": "Enter amount to pay:",
+        "confirm_payment": "Confirm Payment",
+        "payment_success": "Payment Successful!",
+        "payment_success_desc": "Payment of {{amount}} has been processed successfully.",
+        "statuses": {
+            "pending": "Pending",
+            "approved": "Approved",
+            "active": "Active",
+            "completed": "Completed",
+            "rejected": "Rejected",
+            "defaulted": "Defaulted"
+        },
+        "status_descs": {
+            "pending": "Your application is under review. We'll notify you once a decision is made.",
+            "approved": "Congratulations! Your loan has been approved. Funds will be disbursed soon.",
+            "active": "Your loan is active. Next payment due on {{date}}.",
+            "rejected": "Unfortunately, your application was not approved. Contact support for details."
+        },
+        "stats": {
+            "balance": "Balance",
+            "available_balance": "Available balance",
+            "paid": "Paid",
+            "paid_pct": "{{percent}}% paid"
+        }
+    },
+    "loans_screen": {
+        "title": "Loan Products",
+        "subtitle": "Choose from our range of flexible financing options",
+        "view_details": "View Details",
+        "tabs": {
+            "all": "All Loans",
+            "mine": "My Loans"
+        },
+        "profit": "Profit",
+        "minimum": "Minimum",
+        "maximum": "Maximum",
+        "repayment": "Repayment",
+        "flexible": "Flexible",
+        "no_products": "No Loan Products available at the moment.",
+        "no_loan_products": "No Loan Products",
+        "no_active_loans": "No Active Loans",
+        "total_payable": "Total Payable"
+    },
+    "loans": {
+        "beermaal": {
+            "title": "Agricultural Loans (Beermaal)",
+            "short_desc": "Tailored financing solutions for farmers to expand operations and improve agricultural productivity."
+        },
+        "xoolomaal": {
+            "title": "Livestock (Xoolomaal)",
+            "short_desc": "Financial support for livestock farmers and traders to purchase animals and improve husbandry practices."
+        },
+        "badmaal": {
+            "title": "Fishery (Badmaal)",
+            "short_desc": "Specialized loans for fishermen and fisherwomen to purchase equipment and expand fishing operations."
+        },
+        "business": {
+            "title": "Small Business Loans",
+            "short_desc": "Working capital and expansion loans for small and medium enterprises."
+        },
+        "medical": {
+            "title": "Emergency Medical Loans",
+            "short_desc": "Quick access to funds for medical emergencies and healthcare expenses."
+        }
+    },
+    "services_screen": {
+        "title": "Maal Services",
+        "subtitle": "Shariah-compliant financial solutions for everyone",
+        "search_placeholder": "Search services...",
+        "no_services_found": "No services found",
+        "try_different": "Try a different category or search term",
+        "featured": "Featured",
+        "calculate": "Calculate",
+        "learn_more": "Learn More",
+        "profit_calculator": "Profit Calculator",
+        "select_service": "Select Service",
+        "amount_label": "Amount ($)",
+        "amount_placeholder": "Enter amount",
+        "duration_label": "Duration (months)",
+        "duration_placeholder": "Enter duration",
+        "calculate_button": "Calculate Profit",
+        "service_not_found": "Service not found",
+        "start_ussd": "Start Plan via USSD",
+        "dial_to_begin": "Dial {{code}} to begin",
+        "how_it_works": "How It Works",
+        "key_features": "Key Features",
+        "requirements": "Requirements",
+        "eligibility": "Eligibility",
+        "shariah_compliant_title": "Shariah Compliant",
+        "shariah_compliant_desc": "This service is fully compliant with Islamic finance principles. No riba is involved. All investments and returns are based on ethical, Shariah-approved methods.",
+        "contact_info": "Contact Information",
+        "business_hours": "Business Hours: 8:00 AM - 5:00 PM",
+        "reset_calculator": "Reset Calculator",
+        "buying_price": "Buying Price per Unit ($)",
+        "selling_price": "Selling Price per Unit ($)",
+        "quantity": "Quantity",
+        "additional_expenses": "Additional Expenses ($)",
+        "overhead_costs": "Overhead Costs ($)",
+        "total_cost": "Total Cost",
+        "total_revenue": "Total Revenue",
+        "net_profit": "Net Profit",
+        "net_loss": "Net Loss",
+        "profit_margin": "Profit Margin",
+        "roi": "Return on Investment",
+        "break_even": "You need to sell {{count}} units to break even",
+        "maximization_tips": "Profit Maximization Tips",
+        "tip_reduce_overhead": "Reduce overhead costs where possible",
+        "tip_bulk_buy": "Buy in bulk for better unit prices",
+        "tip_increase_price": "Increase selling price gradually",
+        "tip_minimize_waste": "Minimize wastage and spoilage",
+        "tip_track_expenses": "Track all expenses accurately",
+        "period": "Period",
+        "amount_range": "Amount Range",
+        "profit_rate": "Profit Rate",
+        "share_message": "Check out {{title}} from Maal Microfinance: {{desc}}. Visit our website for more details."
+    },
+    "services_data": {
+        "1": {
+            "title": "Tooko Service",
+            "short_desc": "Modern Ayuuto/Hagbad system for individuals to save and double investments",
+            "desc": "The Tooko Service modernizes the traditional Somali Ayuuto/Hagbad system to help low-income individuals build consistent savings and investment habits. Users save a fixed amount for a pre-selected period (weekly, monthly, yearly), and after that period, Maal doubles their savings as an investment return.",
+            "how_it_works": [
+                "Select your savings period (1 week, 1 month, 1 year)",
+                "Set your regular contribution amount",
+                "Make consistent savings during the period",
+                "At maturity, receive your savings doubled by Maal",
+                "Continue with new savings cycles"
+            ],
+            "features": [
+                "Double your savings at maturity",
+                "Flexible savings periods",
+                "No minimum balance required",
+                "Mobile money integration",
+                "Financial discipline building"
+            ],
+            "requirements": [
+                "Government-issued ID",
+                "Maal account registration",
+                "Mobile money account"
+            ],
+            "eligibility": [
+                "Individuals aged 18+",
+                "Regular income source",
+                "Commitment to savings period"
+            ],
+            "savings_period": "1 week to 1 year",
+            "profit_rate_val": "100% return at maturity"
+        },
+        "2": {
+            "title": "Taran Program",
+            "short_desc": "Fixed-term savings with profit-sharing from institutional investments",
+            "desc": "The Taran Program allows clients to deposit funds for a set term and earn a share of profits generated from pooled investments in Shariah-compliant ventures. This is a Mudaraba-based investment where profits are shared between investor and fund manager.",
+            "how_it_works": [
+                "Deposit funds for 12-36 months fixed term",
+                "Funds are pooled for Shariah-compliant investments",
+                "Earn profit share based on investment performance",
+                "Receive principal + profits at maturity",
+                "Option to reinvest automatically"
+            ],
+            "features": [
+                "Shariah-compliant profit-sharing",
+                "Fixed term with predictable returns",
+                "Professional fund management",
+                "Higher returns than regular savings",
+                "Investment diversification"
+            ],
+            "requirements": [
+                "Government-issued ID",
+                "Proof of address",
+                "Minimum deposit $1000",
+                "Bank account details"
+            ],
+            "eligibility": [
+                "Individuals and businesses",
+                "Minimum age: 21 years",
+                "Valid identification",
+                "Source of funds declaration"
+            ],
+            "savings_period": "12-36 months",
+            "profit_rate_val": "12-18% annually"
+        },
+        "3": {
+            "title": "Taakulo Program",
+            "short_desc": "Microfinance support for diaspora relatives and small businesses",
+            "desc": "The Taakulo Program provides microfinance support to individuals in Somalia—especially those with diaspora relatives or running businesses—to help them start or expand income-generating activities. This includes small business loans, equipment financing, and working capital.",
+            "how_it_works": [
+                "Apply for microfinance support",
+                "Specify business or personal needs",
+                "Get credit assessment and approval",
+                "Receive funds disbursement",
+                "Repay with flexible terms"
+            ],
+            "features": [
+                "Diaspora family support option",
+                "Business expansion financing",
+                "Competitive profit rates",
+                "Grace periods available",
+                "Business mentoring included"
+            ],
+            "requirements": [
+                "Business plan or project proposal",
+                "Identification documents",
+                "Proof of business (if applicable)",
+                "Guarantor information"
+            ],
+            "eligibility": [
+                "Somalia residents with diaspora relatives",
+                "Small business owners",
+                "Income-generating activity",
+                "Good credit history"
+            ],
+            "savings_period": "6-24 months loan term",
+            "profit_rate_val": "15-18% annually"
+        },
+        "4": {
+            "title": "Tanaad Program",
+            "short_desc": "Automated family support payments with scheduled disbursements",
+            "desc": "The Tanaad Program allows users to deposit funds and set up automated payments to family members or dependents. Users can specify withdrawal frequency (weekly, monthly, etc.) and Maal will automatically disburse funds to beneficiaries according to the schedule.",
+            "how_it_works": [
+                "Deposit funds into Tanaad account",
+                "Add beneficiaries with their details",
+                "Set disbursement frequency and amounts",
+                "Maal automatically sends payments",
+                "Monitor transactions and balances"
+            ],
+            "features": [
+                "Automated family support payments",
+                "Multiple beneficiary management",
+                "Flexible scheduling options",
+                "Real-time transaction tracking",
+                "Mobile money integration"
+            ],
+            "requirements": [
+                "Government-issued ID",
+                "Beneficiary identification",
+                "Mobile money accounts",
+                "Proof of relationship (optional)"
+            ],
+            "eligibility": [
+                "Individuals with family dependents",
+                "Regular income source",
+                "Valid identification",
+                "Active mobile money account"
+            ],
+            "savings_period": "Ongoing",
+            "profit_rate_val": "N/A - Service fee based"
+        },
+        "5": {
+            "title": "Talo Maal",
+            "short_desc": "Free business consultation and advisory services",
+            "desc": "Talo Maal provides free business consultation services to entrepreneurs and small business owners. Get expert advice on business planning, financial management, market strategies, and growth opportunities from experienced business consultants.",
+            "how_it_works": [
+                "Request consultation via app, phone, or in-person",
+                "Select consultation type (business, financial, etc.)",
+                "Schedule appointment with consultant",
+                "Receive personalized advice and recommendations",
+                "Get follow-up support as needed"
+            ],
+            "features": [
+                "Free business consultations",
+                "Expert financial advice",
+                "Business plan development",
+                "Market analysis support",
+                "Growth strategy planning"
+            ],
+            "requirements": [
+                "Business registration (for businesses)",
+                "Basic business information",
+                "Consultation topic details"
+            ],
+            "eligibility": [
+                "Entrepreneurs and business owners",
+                "Startup founders",
+                "Individuals planning businesses",
+                "Existing business seeking growth"
+            ]
+        },
+        "6": {
+            "title": "Maal Dhowr",
+            "short_desc": "Financial literacy training and workshops",
+            "desc": "Maal Dhowr offers financial literacy training programs and workshops to educate individuals and businesses on money management, savings, investments, and financial planning. Programs are available in-person and online.",
+            "how_it_works": [
+                "Browse available training programs",
+                "Register for workshops or courses",
+                "Attend in-person or online sessions",
+                "Learn financial management skills",
+                "Get certification upon completion"
+            ],
+            "features": [
+                "Free financial literacy training",
+                "Certified trainers",
+                "Practical money management skills",
+                "Business financial education",
+                "Youth financial literacy programs"
+            ],
+            "requirements": [
+                "Registration for specific programs",
+                "Basic identification",
+                "Commitment to attend sessions"
+            ],
+            "eligibility": [
+                "All individuals interested in financial education",
+                "Business owners and employees",
+                "Youth and students",
+                "Community groups"
+            ]
+        },
+        "7": {
+            "title": "Maal Coop Service",
+            "short_desc": "Group savings and investment program for cooperatives",
+            "desc": "Maal Coop Service is designed for groups, cooperatives, and associations to pool resources for collective savings and investments. Similar to Tooko but for organized groups with shared financial goals.",
+            "how_it_works": [
+                "Group registers as a cooperative",
+                "Set group savings goals and rules",
+                "Members make regular contributions",
+                "Funds are pooled for group investments",
+                "Profits distributed according to contribution"
+            ],
+            "features": [
+                "Group savings management",
+                "Collective investment opportunities",
+                "Transparent contribution tracking",
+                "Group decision-making on investments",
+                "Higher returns through pooled resources"
+            ],
+            "requirements": [
+                "Group registration documents",
+                "Member identification",
+                "Group constitution/rules",
+                "Authorized signatories"
+            ],
+            "eligibility": [
+                "Registered cooperatives",
+                "Community groups",
+                "Business associations",
+                "Minimum 5 members"
+            ],
+            "savings_period": "3-24 months",
+            "profit_rate_val": "Based on group investments"
+        },
+        "8": {
+            "title": "Degaan Maal Service",
+            "short_desc": "Community development and infrastructure financing",
+            "desc": "Degaan Maal Service provides financing for community development projects, infrastructure improvements, and public goods. This includes water projects, sanitation, community centers, and other initiatives that benefit multiple community members.",
+            "how_it_works": [
+                "Community identifies development need",
+                "Submit project proposal and budget",
+                "Community fundraising with Maal matching",
+                "Project implementation with oversight",
+                "Community ownership and maintenance"
+            ],
+            "features": [
+                "Community development financing",
+                "Matching funds from Maal",
+                "Project management support",
+                "Transparent fund utilization",
+                "Sustainable community projects"
+            ],
+            "requirements": [
+                "Community project proposal",
+                "Feasibility study",
+                "Community contribution commitment",
+                "Project implementation plan"
+            ],
+            "eligibility": [
+                "Registered community groups",
+                "Local government partnerships",
+                "Non-profit organizations",
+                "Community development committees"
+            ],
+            "savings_period": "Project-based",
+            "profit_rate_val": "Social return on investment"
+        },
+        "9": {
+            "title": "Xisaab Maal",
+            "short_desc": "Profit calculator and financial planning tool",
+            "desc": "Xisaab Maal is a digital calculator that helps users estimate profits, returns, and financial projections for various Maal services. Plan your savings, investments, and loans with accurate calculations.",
+            "how_it_works": [
+                "Select service type to calculate",
+                "Input amount, duration, and other parameters",
+                "View calculated returns and projections",
+                "Compare different scenarios",
+                "Save and share calculations"
+            ],
+            "features": [
+                "Profit and return calculations",
+                "Savings projection tools",
+                "Loan repayment calculators",
+                "Investment scenario comparisons",
+                "Export and share results"
+            ],
+            "requirements": [
+                "Basic financial information",
+                "Service parameters"
+            ],
+            "eligibility": [
+                "All Maal customers and prospects",
+                "Financial planners",
+                "Business owners",
+                "Individuals planning finances"
+            ]
+        }
+    }
+}
