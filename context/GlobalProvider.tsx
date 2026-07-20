@@ -125,6 +125,8 @@ const GlobalProvider = ({ children }: GlobalProviderProps) => {
     // AsyncStorage or SecureStore — this prevents an attacker from replaying
     // a stale 'ok' result across app launches.
     const [appStatus, setAppStatus] = useState<IntegrityStatus | 'checking'>('checking');
+    // Tracks whether the app was ever blocked so we can navigate properly on recovery
+    const [wasBlocked, setWasBlocked] = useState(false);
 
     const runIntegrityCheck = async () => {
         setAppStatus('checking');
@@ -142,6 +144,26 @@ const GlobalProvider = ({ children }: GlobalProviderProps) => {
         runIntegrityCheck();
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
+
+    // Track when the app enters a blocked state
+    useEffect(() => {
+        if (appStatus === 'unavailable' || appStatus === 'error') {
+            setWasBlocked(true);
+        }
+    }, [appStatus]);
+
+    // When recovering from a blocked state, navigate to root so Expo Router
+    // doesn't fall back to its sitemap screen (which exposes all routes).
+    useEffect(() => {
+        if (wasBlocked && appStatus === 'ok') {
+            setWasBlocked(false);
+            // Give the Stack navigator time to mount before navigating
+            const timer = setTimeout(() => {
+                router.replace('/');
+            }, 150);
+            return () => clearTimeout(timer);
+        }
+    }, [wasBlocked, appStatus]);
 
     /** Exposed in context so AppUnavailableScreen can trigger a retry */
     const retryIntegrityCheck = async () => {
