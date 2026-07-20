@@ -8,12 +8,24 @@
     "scheme": "maal",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "enabled": true,
+      "url": "https://u.expo.dev/bfd5b3e8-3e01-4c7e-8d71-84aeca492d23",
+      "checkAutomatically": "ON_LOAD",
+      "fallbackToCacheTimeout": 0,
+      "requestHeaders": {
+        "expo-channel-name": "production"
+      }
+    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.mobile.maal",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
-        "NSLocationWhenInUseUsageDescription":"Your location is used to support delivery and improve services. For example, we use your location to deliver purchased items to your address and analyze service availability in your area.",
+        "NSLocationWhenInUseUsageDescription": "Your location is used to support delivery and improve services. For example, we use your location to deliver purchased items to your address and analyze service availability in your area.",
         "NSCameraUsageDescription": "The camera is used for identity verification during registration. For example, you can take a selfie to confirm your identity and prevent fraud.",
         "NSPhotoLibraryUsageDescription": "Your photo library is used to upload required images during registration. For example, you can select and upload photos of your next of kin to confirm their identity and prevent fraud."
       }
@@ -26,7 +38,8 @@
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "package": "com.mobile.maal",
-      "softwareKeyboardLayoutMode": "resize"
+      "softwareKeyboardLayoutMode": "resize",
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "bundler": "metro"
@@ -53,7 +66,8 @@
             "usesCleartextTraffic": true
           }
         }
-      ]
+      ],
+      "expo-updates"
     ],
     "experiments": {
       "typedRoutes": true,

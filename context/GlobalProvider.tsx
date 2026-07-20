@@ -1,6 +1,8 @@
 
 /* eslint-disable import/no-named-as-default-member */
 
+import { checkAppIntegrity, IntegrityStatus } from "@/app/api/integrity";
+import AppUnavailableScreen from "@/app/pages/AppUnavailable";
 import { getUserImage } from "@/app/api/profile";
 import { icons } from "@/constants";
 import { useNotification } from "@/context/NotificationContext";
@@ -15,13 +17,15 @@ import * as SecureStore from 'expo-secure-store';
 import { StatusBar } from "expo-status-bar";
 import { createContext, Dispatch, ReactNode, SetStateAction, useContext, useEffect, useState } from "react";
 import {
+    ActivityIndicator,
     I18nManager,
     Image,
     Platform,
     RefreshControl,
     ScrollView,
     StyleSheet,
-    Text
+    Text,
+    View,
 } from "react-native";
 import i18n, { SupportedLocale, TranslationKeys, } from "../i18n";
 
@@ -77,6 +81,10 @@ interface GlobalContextType {
     avatarUrl?: string;
     setAvatarUrl: Dispatch<SetStateAction<string | undefined>>;
     refreshAvatar: () => Promise<void>;
+    /** Current application integrity status */
+    appStatus: IntegrityStatus | 'checking';
+    /** Re-run the integrity check (exposed for the AppUnavailableScreen retry button) */
+    retryIntegrityCheck: () => Promise<void>;
 }
 
 interface GlobalProviderProps {
@@ -111,6 +119,35 @@ const GlobalProvider = ({ children }: GlobalProviderProps) => {
     const [hasChosenCountry, setHasChosenCountry] = useState(false);
     const [deviceId, setDeviceId] = useState<string | null>(null);
     const [clientId, setClientId] = useState<string>("");
+
+    // ─── Application Integrity Check ──────────────────────────────────────────
+    // Result is cached in-memory only (session-scoped). Never persisted to
+    // AsyncStorage or SecureStore — this prevents an attacker from replaying
+    // a stale 'ok' result across app launches.
+    const [appStatus, setAppStatus] = useState<IntegrityStatus | 'checking'>('checking');
+
+    const runIntegrityCheck = async () => {
+        setAppStatus('checking');
+        try {
+            const status = await checkAppIntegrity();
+            setAppStatus(status);
+        } catch {
+            // checkAppIntegrity is designed to never throw; be defensive anyway
+            setAppStatus('error');
+        }
+    };
+
+    // Runs once on provider mount — before any child route can render
+    useEffect(() => {
+        runIntegrityCheck();
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+
+    /** Exposed in context so AppUnavailableScreen can trigger a retry */
+    const retryIntegrityCheck = async () => {
+        await runIntegrityCheck();
+    };
+    // ──────────────────────────────────────────────────────────────────────────
 
     const isRTL = I18nManager.isRTL;
 
@@ -384,15 +421,52 @@ const GlobalProvider = ({ children }: GlobalProviderProps) => {
                 saveCountry,
                 avatarUrl,
                 setAvatarUrl,
-                refreshAvatar
+                refreshAvatar,
+                appStatus,
+                retryIntegrityCheck,
             }}
         >
-            {!isConnected ? <NoInternetScreen /> : children}
+            {/* ── Integrity gate — renders before ANY route content ────────────
+                Priority order:
+                  1. No internet             → NoInternetScreen
+                  2. Integrity 'checking'    → IntegrityLoadingScreen (spinner)
+                  3. Integrity 'ok'          → render children normally
+                  4. Integrity 'unavailable'
+                     or 'error'              → AppUnavailableScreen (full block)
+
+                Because this gate lives in GlobalProvider — the topmost React
+                context wrapping ALL routes — it is physically impossible for
+                any screen to render before the check resolves. Deep-link
+                navigation cannot bypass it.
+            ─────────────────────────────────────────────────────────────────── */}
+            {!isConnected ? (
+                <NoInternetScreen />
+            ) : appStatus === 'checking' ? (
+                <IntegrityLoadingScreen />
+            ) : appStatus === 'ok' ? (
+                children
+            ) : (
+                <AppUnavailableScreen
+                    isNetworkError={appStatus === 'error'}
+                    onRetrySuccess={() => setAppStatus('ok')}
+                />
+            )}
         </GlobalContext.Provider>
     );
 };
 
-// No Internet Connection Screen
+// ─── Integrity Loading Screen ─────────────────────────────────────────────────
+// Brief spinner shown while the status check is in-flight. Prevents any route
+// from flashing on screen before the result is known.
+const IntegrityLoadingScreen = () => (
+    <View style={styles.integrityLoading}>
+        <StatusBar style="dark" backgroundColor="#FFFFFF" />
+        <ActivityIndicator size="large" color="#1E7B5B" />
+        <Text style={styles.integrityLoadingText}>Verifying application…</Text>
+    </View>
+);
+
+// ─── No Internet Connection Screen ───────────────────────────────────────────
 const NoInternetScreen = () => {
     const [refreshing, setRefreshing] = useState(false);
 
@@ -466,7 +540,19 @@ const styles = StyleSheet.create({
     },
     subText: {
         fontSize: 16
-    }
+    },
+    integrityLoading: {
+        flex: 1,
+        justifyContent: "center",
+        alignItems: "center",
+        backgroundColor: "#FFFFFF",
+        gap: 16,
+    },
+    integrityLoadingText: {
+        fontSize: 14,
+        color: "#888888",
+        fontFamily: "Poppins-Regular",
+    },
 });
 
 export default GlobalProvider;

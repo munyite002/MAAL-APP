@@ -7,13 +7,15 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
+      "channel": "development",
       "env": {
-          "GOOGLE_SERVICES_JSON": "./google-services.json",
-          "EXPO_PUBLIC_BASE_URL": "https://api.maalmicrofinance.com/api"
-        }
+        "GOOGLE_SERVICES_JSON": "./google-services.json",
+        "EXPO_PUBLIC_BASE_URL": "https://api.maalmicrofinance.com/api"
+      }
     },
     "preview": {
       "distribution": "internal",
+      "channel": "preview",
       "android": {
         "distribution": "internal",
         "env": {
@@ -24,10 +26,11 @@
     },
     "production": {
       "autoIncrement": true,
+      "channel": "production",
       "env": {
-          "GOOGLE_SERVICES_JSON": "./google-services.json",
-          "EXPO_PUBLIC_BASE_URL": "https://api.maalmicrofinance.com/api"
-        }
+        "GOOGLE_SERVICES_JSON": "./google-services.json",
+        "EXPO_PUBLIC_BASE_URL": "https://api.maalmicrofinance.com/api"
+      }
     }
   },
   "submit": {

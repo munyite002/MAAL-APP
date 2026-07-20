@@ -98,6 +98,7 @@ function RootLayoutContent() {
         <Stack.Screen name="pages/Country" />
         <Stack.Screen name="(forgot-pin)" />
         <Stack.Screen name="pages/Upgrade" />
+        <Stack.Screen name="pages/AppUnavailable" options={{ gestureEnabled: false }} />
         <Stack.Screen name="(loans)" />
         <Stack.Screen name="chat/[chatId]" />
         <Stack.Screen name="accounts/[accountId]" />
